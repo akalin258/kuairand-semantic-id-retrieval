@@ -1,0 +1,31 @@
+Full inference 2.11.0+cu128 cuda
+pop_0 different capped ranks: 0
+pop 0.037921348 0.018241766 0.18988764
+tower_2026 different capped ranks: 0
+tower 0.00252809 0.000929238 0.065337079
+tower_mns_2026 different capped ranks: 0
+tower_mns 0.059157303 0.030264943 0.27488764
+sasrec_2026 different capped ranks: 0
+sasrec 0.058876404 0.029170597 0.30005618
+tag_2026 different capped ranks: 0
+tag_2027 different capped ranks: 0
+tag_2028 different capped ranks: 0
+tag 0.059026217 0.029727968 0.279494382
+random_2026 different capped ranks: 0
+random_2027 different capped ranks: 0
+random_2028 different capped ranks: 0
+random 0.057902622 0.029966796 0.266610487
+K 10 net by seed [ 5. 39. 16.] delta pp 0.11235955056179774 95% CI [-0.0505618   0.28843633]
+K 100 net by seed [300. 223. 165.] delta pp 1.288389513108614 95% CI [0.98127341 1.59363296]
+PASS: all 18 table entries match the archived means.
+Archived timings, ms/user 0.1658 0.0217 ratio 7.64
+Hits@100, tower and RQ 1 0
+rqkmeans_2026_beam32 leaf and item hits 8 0
+rqkmeans_2026_beam64 leaf and item hits 14 0
+rqkmeans_2026 leaf and item hits 35 0
+rqkmeans_2027_beam32 leaf and item hits 12 1
+rqkmeans_2027_beam64 leaf and item hits 19 1
+rqkmeans_2027 leaf and item hits 44 1
+rqkmeans_2028_beam32 leaf and item hits 15 0
+rqkmeans_2028_beam64 leaf and item hits 24 0
+rqkmeans_2028 leaf and item hits 32 0

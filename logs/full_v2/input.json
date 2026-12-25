@@ -1,0 +1,66 @@
+{
+  "version": "1k-v2",
+  "history": 20,
+  "bounds": [
+    1649347200000,
+    1650211200000,
+    1650556800000,
+    1652025600000
+  ],
+  "n": 4371868,
+  "strictly_earlier_verified": true,
+  "splits": {
+    "train": {
+      "samples": 969807,
+      "users": 970,
+      "targets": 474232,
+      "warm": 969807,
+      "warm_rate": 1.0
+    },
+    "val": {
+      "samples": 908,
+      "users": 908,
+      "targets": 862,
+      "warm": 358,
+      "warm_rate": 0.394273
+    },
+    "test_std": {
+      "samples": 970,
+      "users": 970,
+      "targets": 906,
+      "warm": 97,
+      "warm_rate": 0.1
+    },
+    "test_std_5x": {
+      "samples": 4850,
+      "users": 970,
+      "targets": 4336,
+      "warm": 648,
+      "warm_rate": 0.133608
+    }
+  },
+  "scaling_core": {
+    "train_core": {
+      "samples": 400536,
+      "users": 967,
+      "targets": 46369,
+      "warm": 400536,
+      "warm_rate": 1.0
+    },
+    "val_core": {
+      "samples": 876,
+      "users": 876,
+      "targets": 723,
+      "warm": 872,
+      "warm_rate": 0.995434
+    },
+    "test_core": {
+      "samples": 965,
+      "users": 965,
+      "targets": 893,
+      "warm": 959,
+      "warm_rate": 0.993782
+    }
+  },
+  "seconds": 44.99
+}

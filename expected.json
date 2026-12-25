@@ -1,0 +1,14 @@
+{
+  "train": {
+    "x": "6a4172d6a7ece9a669d57dc3a390fe2decb04a3ac55e5424b4a9153dc7d355f9",
+    "y": "45c6af363c9feca273246c04b40980086131d1071d6b2084e31db8cf8d254541"
+  },
+  "val": {
+    "x": "3ae361fdbaeb98f36ccc3a42dbac320d8e29891de1d9613763df1317aebb475d",
+    "y": "e6bb5487ba868520962d1831bd0b997a4dd386a410943f6d96cf3e14438fd34c"
+  },
+  "test_std": {
+    "x": "5bd0f345ed1209a454a67f44fe23a28b060dbaa5e1ee0cee1dd9653ddd35bb06",
+    "y": "9752ae751f3ce3bf1e9511ee6db52a635b8807506d0de04ebbc2e6a989fbdd02"
+  }
+}

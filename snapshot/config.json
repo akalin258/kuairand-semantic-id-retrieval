@@ -1,0 +1,46 @@
+{
+  "mns": {
+    "k": 256,
+    "seed": 2026,
+    "uniform": "PCG64 with replacement",
+    "q": "train target + uniform",
+    "logq": "train only, actual batch size",
+    "candidate_source": "tower_mns_2026"
+  },
+  "smoke": false,
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "baseline_seed": 2026,
+  "epochs": 4,
+  "batch": 256,
+  "decode_batch": 64,
+  "mlp_batch": 1024,
+  "optimizer": "fused AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "dim": 64,
+  "layers": 2,
+  "heads": 2,
+  "ff": 128,
+  "dropout": 0.1,
+  "dtype": "fp32",
+  "max_history": 20,
+  "min_history": 3,
+  "prior_strength": 20,
+  "fusion": [
+    0.7,
+    0.3
+  ],
+  "penalties": [
+    0.16,
+    0.35
+  ],
+  "primary": "tag - random HR@10",
+  "bootstrap_seed": 42,
+  "bootstrap_reps": 2000,
+  "selection": "last epoch",
+  "smoke_limits": null
+}

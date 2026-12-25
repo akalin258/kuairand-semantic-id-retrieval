@@ -1,0 +1,31 @@
+{
+  "models": [
+    "tower",
+    "seq",
+    "hstu",
+    "tag",
+    "tag_author",
+    "random",
+    "rqkmeans"
+  ],
+  "seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "smoke": false,
+  "N": 4371868,
+  "history_items": 475021,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.12.1+cu130",
+  "epochs": 4,
+  "batch": 512,
+  "lr": 0.0015,
+  "neg_k": 512,
+  "slots": 2048,
+  "beams": [
+    32,
+    64,
+    128
+  ]
+}
